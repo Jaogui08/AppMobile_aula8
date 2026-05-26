@@ -13,15 +13,17 @@ export default function Login(){
                 <FormField placeholder={"Usuario"} secure={false}/>
                 <FormField placeholder={"Contraseña"} secure={true}/>
 
-                <Link style={stylesPan.login} href={"/login"}>
+                <Link style={stylesPan.login} href={"/home-panaderia"}>
                     <Text>Iniciar sesión</Text>
                 </Link>
 
-                <Text style={{color: "#315BC8", fontSize: 20, fontWeight: 700}}>¿Olvidaste tu contraseña?</Text>
+                <Text style={{color: "#315BC8", fontSize: 20, fontWeight: 700, marginTop: 20, marginBottom: 20}}>¿Olvidaste tu contraseña?</Text>
 
-                <Text style={stylesPan.criar}>Crear cuenta</Text>
+                <Link style={stylesPan.criar} href={"/login"}>
+                    <Text>Crear cuenta</Text>
+                </Link>
 
-                <Text style={{color: "#315BC8", fontSize: 20, fontWeight: 700}}>¿Necesitas Ayuda?</Text>
+                <Text style={{color: "#315BC8", fontSize: 20, fontWeight: 700, marginTop: 80}}>¿Necesitas Ayuda?</Text>
             </View>
         </ImageBackground>
     );

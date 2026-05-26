@@ -9,7 +9,7 @@ type propsFormField = {
 export default function FormField(props: propsFormField) {
     return (
         <View>
-            <TextInput placeholder={props.placeholder} placeholderTextColor={"#797979"} style={stylesPan.input} secureTextEntry={props.secure} />
+            <TextInput placeholder={props.placeholder} placeholderTextColor={"#79747E"} style={stylesPan.input} secureTextEntry={props.secure} />
         </View>
     );
 }

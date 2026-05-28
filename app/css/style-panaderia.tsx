@@ -64,8 +64,8 @@ const stylesPan = StyleSheet.create({
 
     containerHome: {
         width: "100%",
-        height: "100%",
-        alignItems: "center"
+        alignItems: "center",
+        paddingBottom: 50,
     },
     nav1: {
         display: "flex",
@@ -145,6 +145,35 @@ const stylesPan = StyleSheet.create({
         alignItems: "center",
         justifyContent: "flex-end",
         gap: 15,
+    },
+
+    containerHome2: {
+        width: "100%",
+        height: "100%",
+        alignItems: "center",
+        backgroundColor: "#315bc8",
+    },
+    buscar02: {
+        backgroundColor: "#ffffff",
+        width: 290,
+        display: "flex",
+        flexDirection: "row",
+        justifyContent: "space-between",
+        alignItems: "center",
+        padding: 10,
+        borderRadius: 30
+    },
+    infos: {
+        backgroundColor: "#ffead5",
+    },
+    tab: {
+        display: "flex",
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "center",
+        height: 150,
+        width: "100%",
+        backgroundColor: "#ffffff"
     },
 });
 

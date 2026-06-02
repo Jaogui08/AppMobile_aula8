@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "splash",
-    "slug": "splash",
-    "scheme": "layout-completo",
+    "name": "panaderia",
+    "slug": "panaderia",
+    "scheme": "panaderia",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

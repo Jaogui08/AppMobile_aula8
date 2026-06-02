@@ -19,7 +19,7 @@ export default function Login(){
 
                 <Text style={{color: "#315BC8", fontSize: 20, fontWeight: 700, marginTop: 20, marginBottom: 20}}>¿Olvidaste tu contraseña?</Text>
 
-                <Link style={stylesPan.criar} href={"/login"}>
+                <Link style={stylesPan.criar} href={"/login-panaderia"}>
                     <Text>Crear cuenta</Text>
                 </Link>
 

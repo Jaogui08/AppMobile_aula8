@@ -165,15 +165,33 @@ const stylesPan = StyleSheet.create({
     },
     infos: {
         backgroundColor: "#ffead5",
+        alignItems: "center",
+        width: "100%",
+        position: "relative",
+        paddingTop: 170,
+        paddingBottom: 20,
+        borderTopLeftRadius: 50,
+        borderTopRightRadius: 50,
+    },
+    infosImage: {
+        position: "absolute",
+        width: 330,
+        height: 330,
+        top: -140,
     },
     tab: {
         display: "flex",
         flexDirection: "row",
         alignItems: "center",
         justifyContent: "center",
-        height: 150,
+        height: 100,
         width: "100%",
-        backgroundColor: "#ffffff"
+        backgroundColor: "#ffffff",
+        gap: 20,
+        marginTop: 20,
+        borderTopLeftRadius: 50,
+        borderTopRightRadius: 50,
+        boxShadow: "inset 0px 3px 7px 0px #00000047",
     },
 });
 
